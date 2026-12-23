@@ -15,21 +15,21 @@
           "Microsoft.Extensions.Logging.Debug": "10.0.0",
           "Microsoft.Maui.Controls": "10.0.80",
           "Microsoft.Web.WebView2.Core.Projection": "1.0.3179.45",
-          "runtimepack.Microsoft.Windows.SDK.NET.Ref": "10.0.19041.57"
+          "runtimepack.Microsoft.Windows.SDK.NET.Ref": "10.0.19041.87"
         },
         "runtime": {
           "App.dll": {}
         }
       },
-      "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.57": {
+      "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.87": {
         "runtime": {
           "Microsoft.Windows.SDK.NET.dll": {
             "assemblyVersion": "10.0.19041.38",
-            "fileVersion": "10.0.19041.55"
+            "fileVersion": "10.0.19041.86"
           },
           "WinRT.Runtime.dll": {
-            "assemblyVersion": "2.2.0.0",
-            "fileVersion": "2.2.0.48161"
+            "assemblyVersion": "2.3.1.0",
+            "fileVersion": "2.3.1.54291"
           }
         }
       },
@@ -41,7 +41,8 @@
         "runtime": {
           "lib/netstandard2.0/BarcodeStandard.dll": {
             "assemblyVersion": "3.1.5.0",
-            "fileVersion": "3.1.5.0"
+            "fileVersion": "3.1.5.0",
+            "localPath": "BarcodeStandard.dll"
           }
         }
       },
@@ -53,7 +54,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/CommunityToolkit.Maui.dll": {
             "assemblyVersion": "14.2.0.0",
-            "fileVersion": "14.2.0.0"
+            "fileVersion": "14.2.0.0",
+            "localPath": "CommunityToolkit.Maui.dll"
           }
         }
       },
@@ -67,7 +69,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/CommunityToolkit.Maui.Core.dll": {
             "assemblyVersion": "14.2.0.0",
-            "fileVersion": "14.2.0.0"
+            "fileVersion": "14.2.0.0",
+            "localPath": "CommunityToolkit.Maui.Core.dll"
           }
         }
       },
@@ -75,7 +78,8 @@
         "runtime": {
           "lib/net8.0-windows10.0.17763/CommunityToolkit.Mvvm.dll": {
             "assemblyVersion": "8.4.0.0",
-            "fileVersion": "8.4.2.1"
+            "fileVersion": "8.4.2.1",
+            "localPath": "CommunityToolkit.Mvvm.dll"
           }
         }
       },
@@ -86,7 +90,8 @@
         "runtime": {
           "lib/net8.0/Microsoft.Data.Sqlite.dll": {
             "assemblyVersion": "10.0.9.0",
-            "fileVersion": "10.0.926.27113"
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.Data.Sqlite.dll"
           }
         }
       },
@@ -99,7 +104,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.dll": {
             "assemblyVersion": "10.0.9.0",
-            "fileVersion": "10.0.926.27113"
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.EntityFrameworkCore.dll"
           }
         }
       },
@@ -107,7 +113,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
             "assemblyVersion": "10.0.9.0",
-            "fileVersion": "10.0.926.27113"
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.EntityFrameworkCore.Abstractions.dll"
           }
         }
       },
@@ -121,7 +128,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.Relational.dll": {
             "assemblyVersion": "10.0.9.0",
-            "fileVersion": "10.0.926.27113"
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.EntityFrameworkCore.Relational.dll"
           }
         }
       },
@@ -149,7 +157,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.Sqlite.dll": {
             "assemblyVersion": "10.0.9.0",
-            "fileVersion": "10.0.926.27113"
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.EntityFrameworkCore.Sqlite.dll"
           }
         }
       },
@@ -160,7 +169,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Caching.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.926.27113"
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.Extensions.Caching.Abstractions.dll"
           }
         }
       },
@@ -175,7 +185,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Caching.Memory.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.926.27113"
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.Extensions.Caching.Memory.dll"
           }
         }
       },
@@ -187,7 +198,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Configuration.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
           }
         }
       },
@@ -198,7 +210,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.926.27113"
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.Extensions.Configuration.Abstractions.dll"
           }
         }
       },
@@ -209,7 +222,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.DependencyInjection.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1126.37416"
+            "fileVersion": "10.0.1126.37416",
+            "localPath": "Microsoft.Extensions.DependencyInjection.dll"
           }
         }
       },
@@ -217,7 +231,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1126.37416"
+            "fileVersion": "10.0.1126.37416",
+            "localPath": "Microsoft.Extensions.DependencyInjection.Abstractions.dll"
           }
         }
       },
@@ -225,7 +240,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.DependencyModel.dll": {
             "assemblyVersion": "10.0.0.9",
-            "fileVersion": "10.0.926.27113"
+            "fileVersion": "10.0.926.27113",
+            "localPath": "Microsoft.Extensions.DependencyModel.dll"
           }
         }
       },
@@ -237,7 +253,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Diagnostics.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Diagnostics.Abstractions.dll"
           }
         }
       },
@@ -248,7 +265,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.FileProviders.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.FileProviders.Abstractions.dll"
           }
         }
       },
@@ -263,7 +281,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Hosting.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Hosting.Abstractions.dll"
           }
         }
       },
@@ -276,7 +295,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Logging.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1126.37416"
+            "fileVersion": "10.0.1126.37416",
+            "localPath": "Microsoft.Extensions.Logging.dll"
           }
         }
       },
@@ -287,7 +307,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1126.37416"
+            "fileVersion": "10.0.1126.37416",
+            "localPath": "Microsoft.Extensions.Logging.Abstractions.dll"
           }
         }
       },
@@ -300,7 +321,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Logging.Debug.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.25.52411"
+            "fileVersion": "10.0.25.52411",
+            "localPath": "Microsoft.Extensions.Logging.Debug.dll"
           }
         }
       },
@@ -312,7 +334,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Options.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1126.37416"
+            "fileVersion": "10.0.1126.37416",
+            "localPath": "Microsoft.Extensions.Options.dll"
           }
         }
       },
@@ -320,7 +343,8 @@
         "runtime": {
           "lib/net10.0/Microsoft.Extensions.Primitives.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.1126.37416"
+            "fileVersion": "10.0.1126.37416",
+            "localPath": "Microsoft.Extensions.Primitives.dll"
           }
         }
       },
@@ -331,12 +355,14 @@
         "runtime": {
           "lib/net6.0-windows10.0.19041.0/Microsoft.Graphics.Canvas.Interop.dll": {
             "assemblyVersion": "1.3.1.0",
-            "fileVersion": "1.3.1.0"
+            "fileVersion": "1.3.1.0",
+            "localPath": "Microsoft.Graphics.Canvas.Interop.dll"
           }
         },
         "native": {
           "runtimes/win-x64/native/Microsoft.Graphics.Canvas.dll": {
-            "fileVersion": "1.3.2.0"
+            "fileVersion": "1.3.2.0",
+            "localPath": "Microsoft.Graphics.Canvas.dll"
           }
         }
       },
@@ -344,7 +370,8 @@
         "runtime": {
           "lib/net6.0/Microsoft.IO.RecyclableMemoryStream.dll": {
             "assemblyVersion": "3.0.1.0",
-            "fileVersion": "3.0.1.0"
+            "fileVersion": "3.0.1.0",
+            "localPath": "Microsoft.IO.RecyclableMemoryStream.dll"
           }
         }
       },
@@ -365,111 +392,146 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Controls.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.8026.31904"
+            "fileVersion": "10.0.8026.31904",
+            "localPath": "Microsoft.Maui.Controls.dll"
           }
         },
         "resources": {
           "lib/net10.0-windows10.0.19041/ar/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ar"
+            "locale": "ar",
+            "localPath": "ar/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ca/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ca"
+            "locale": "ca",
+            "localPath": "ca/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/cs/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "cs"
+            "locale": "cs",
+            "localPath": "cs/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/da/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "da"
+            "locale": "da",
+            "localPath": "da/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/de/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "de"
+            "locale": "de",
+            "localPath": "de/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/el/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "el"
+            "locale": "el",
+            "localPath": "el/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/es/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "es"
+            "locale": "es",
+            "localPath": "es/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/fi/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "fi"
+            "locale": "fi",
+            "localPath": "fi/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/fr/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "fr"
+            "locale": "fr",
+            "localPath": "fr/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/he/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "he"
+            "locale": "he",
+            "localPath": "he/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/hi/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "hi"
+            "locale": "hi",
+            "localPath": "hi/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/hr/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "hr"
+            "locale": "hr",
+            "localPath": "hr/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/hu/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "hu"
+            "locale": "hu",
+            "localPath": "hu/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/id/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "id"
+            "locale": "id",
+            "localPath": "id/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/it/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "it"
+            "locale": "it",
+            "localPath": "it/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ja/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ja"
+            "locale": "ja",
+            "localPath": "ja/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ko/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ko"
+            "locale": "ko",
+            "localPath": "ko/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ms/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ms"
+            "locale": "ms",
+            "localPath": "ms/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/nb/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "nb"
+            "locale": "nb",
+            "localPath": "nb/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/nl/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "nl"
+            "locale": "nl",
+            "localPath": "nl/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/pl/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "pl"
+            "locale": "pl",
+            "localPath": "pl/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/pt-BR/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "pt-BR"
+            "locale": "pt-BR",
+            "localPath": "pt-BR/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/pt/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "pt"
+            "locale": "pt",
+            "localPath": "pt/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ro/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ro"
+            "locale": "ro",
+            "localPath": "ro/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/ru/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "ru"
+            "locale": "ru",
+            "localPath": "ru/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/sk/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "sk"
+            "locale": "sk",
+            "localPath": "sk/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/sv/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "sv"
+            "locale": "sv",
+            "localPath": "sv/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/th/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "th"
+            "locale": "th",
+            "localPath": "th/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/tr/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "tr"
+            "locale": "tr",
+            "localPath": "tr/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/uk/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "uk"
+            "locale": "uk",
+            "localPath": "uk/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/vi/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "vi"
+            "locale": "vi",
+            "localPath": "vi/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/zh-HK/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "zh-HK"
+            "locale": "zh-HK",
+            "localPath": "zh-HK/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/zh-Hans/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "zh-Hans"
+            "locale": "zh-Hans",
+            "localPath": "zh-Hans/Microsoft.Maui.Controls.resources.dll"
           },
           "lib/net10.0-windows10.0.19041/zh-Hant/Microsoft.Maui.Controls.resources.dll": {
-            "locale": "zh-Hant"
+            "locale": "zh-Hant",
+            "localPath": "zh-Hant/Microsoft.Maui.Controls.resources.dll"
           }
         }
       },
@@ -482,7 +544,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Controls.Xaml.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.8026.31904"
+            "fileVersion": "10.0.8026.31904",
+            "localPath": "Microsoft.Maui.Controls.Xaml.dll"
           }
         }
       },
@@ -503,7 +566,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.8026.31904"
+            "fileVersion": "10.0.8026.31904",
+            "localPath": "Microsoft.Maui.dll"
           }
         }
       },
@@ -516,7 +580,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Essentials.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.8026.31904"
+            "fileVersion": "10.0.8026.31904",
+            "localPath": "Microsoft.Maui.Essentials.dll"
           }
         }
       },
@@ -529,7 +594,8 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Graphics.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.8026.31904"
+            "fileVersion": "10.0.8026.31904",
+            "localPath": "Microsoft.Maui.Graphics.dll"
           }
         }
       },
@@ -542,14 +608,16 @@
         "runtime": {
           "lib/net10.0-windows10.0.19041/Microsoft.Maui.Graphics.Win2D.WinUI.Desktop.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.8026.31904"
+            "fileVersion": "10.0.8026.31904",
+            "localPath": "Microsoft.Maui.Graphics.Win2D.WinUI.Desktop.dll"
           }
         }
       },
       "Microsoft.Web.WebView2/1.0.3179.45": {
         "native": {
           "runtimes/win-x64/native/WebView2Loader.dll": {
-            "fileVersion": "1.0.3179.45"
+            "fileVersion": "1.0.3179.45",
+            "localPath": "WebView2Loader.dll"
           }
         }
       },
@@ -570,27 +638,33 @@
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Graphics.Imaging.Projection.dll": {
             "assemblyVersion": "1.8.43.18529",
-            "fileVersion": "1.8.43.18529"
+            "fileVersion": "1.8.43.18529",
+            "localPath": "Microsoft.Graphics.Imaging.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.ContentSafety.Projection.dll": {
             "assemblyVersion": "1.8.43.18529",
-            "fileVersion": "1.8.43.18529"
+            "fileVersion": "1.8.43.18529",
+            "localPath": "Microsoft.Windows.AI.ContentSafety.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Foundation.Projection.dll": {
             "assemblyVersion": "1.8.43.18529",
-            "fileVersion": "1.8.43.18529"
+            "fileVersion": "1.8.43.18529",
+            "localPath": "Microsoft.Windows.AI.Foundation.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Imaging.Projection.dll": {
             "assemblyVersion": "1.8.43.18529",
-            "fileVersion": "1.8.43.18529"
+            "fileVersion": "1.8.43.18529",
+            "localPath": "Microsoft.Windows.AI.Imaging.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Projection.dll": {
             "assemblyVersion": "1.8.43.18529",
-            "fileVersion": "1.8.43.18529"
+            "fileVersion": "1.8.43.18529",
+            "localPath": "Microsoft.Windows.AI.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AI.Text.Projection.dll": {
             "assemblyVersion": "1.8.43.18529",
-            "fileVersion": "1.8.43.18529"
+            "fileVersion": "1.8.43.18529",
+            "localPath": "Microsoft.Windows.AI.Text.Projection.dll"
           }
         }
       },
@@ -601,87 +675,108 @@
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Security.Authentication.OAuth.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Security.Authentication.OAuth.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AppLifecycle.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.AppLifecycle.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AppNotifications.Builder.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.AppNotifications.Builder.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.AppNotifications.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.AppNotifications.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.ApplicationModel.Background.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.Background.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.ApplicationModel.DynamicDependency.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.DynamicDependency.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.ApplicationModel.Resources.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.Resources.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.ApplicationModel.WindowsAppRuntime.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.WindowsAppRuntime.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.BadgeNotifications.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.BadgeNotifications.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Foundation.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Foundation.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Management.Deployment.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Management.Deployment.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Media.Capture.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Media.Capture.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.PushNotifications.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.PushNotifications.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Security.AccessControl.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Security.AccessControl.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Storage.Pickers.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Storage.Pickers.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Storage.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.Storage.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.System.Power.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.System.Power.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.System.Projection.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.System.Projection.dll"
           },
           "lib/net6.0-windows10.0.17763.0/Microsoft.WindowsAppRuntime.Bootstrap.Net.dll": {
             "assemblyVersion": "1.8.0.0",
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.WindowsAppRuntime.Bootstrap.Net.dll"
           }
         },
         "native": {
           "runtimes/win-x64/native/Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll": {
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.Windows.ApplicationModel.Background.UniversalBGTask.dll"
           },
           "runtimes/win-x64/native/Microsoft.WindowsAppRuntime.Bootstrap.dll": {
-            "fileVersion": "1.8.0.0"
+            "fileVersion": "1.8.0.0",
+            "localPath": "Microsoft.WindowsAppRuntime.Bootstrap.dll"
           }
         }
       },
@@ -689,7 +784,8 @@
         "runtime": {
           "lib/net6.0-windows10.0.18362.0/Microsoft.InteractiveExperiences.Projection.dll": {
             "assemblyVersion": "10.0.0.0",
-            "fileVersion": "10.0.27108.1025"
+            "fileVersion": "10.0.27108.1025",
+            "localPath": "Microsoft.InteractiveExperiences.Projection.dll"
           }
         }
       },
@@ -701,11 +797,13 @@
         "runtime": {
           "lib/net8.0-windows10.0.17763.0/Microsoft.ML.OnnxRuntime.dll": {
             "assemblyVersion": "0.0.0.0",
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "Microsoft.ML.OnnxRuntime.dll"
           },
           "lib/net8.0-windows10.0.17763.0/Microsoft.Windows.AI.MachineLearning.Projection.dll": {
             "assemblyVersion": "1.8.2119.38531",
-            "fileVersion": "1.8.2119.38531"
+            "fileVersion": "1.8.2119.38531",
+            "localPath": "Microsoft.Windows.AI.MachineLearning.Projection.dll"
           }
         }
       },
@@ -713,7 +811,8 @@
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.Windows.Widgets.Projection.dll": {
             "assemblyVersion": "1.0.0.0",
-            "fileVersion": "1.0.0.0"
+            "fileVersion": "1.0.0.0",
+            "localPath": "Microsoft.Windows.Widgets.Projection.dll"
           }
         }
       },
@@ -726,7 +825,8 @@
         "runtime": {
           "lib/net6.0-windows10.0.17763.0/Microsoft.WinUI.dll": {
             "assemblyVersion": "3.0.0.0",
-            "fileVersion": "3.0.0.2512"
+            "fileVersion": "3.0.0.2512",
+            "localPath": "Microsoft.WinUI.dll"
           }
         }
       },
@@ -737,7 +837,8 @@
         "runtime": {
           "lib/net10.0/Npgsql.dll": {
             "assemblyVersion": "10.0.3.0",
-            "fileVersion": "10.0.3.0"
+            "fileVersion": "10.0.3.0",
+            "localPath": "Npgsql.dll"
           }
         }
       },
@@ -750,7 +851,8 @@
         "runtime": {
           "lib/net10.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll": {
             "assemblyVersion": "10.0.3.0",
-            "fileVersion": "10.0.3.0"
+            "fileVersion": "10.0.3.0",
+            "localPath": "Npgsql.EntityFrameworkCore.PostgreSQL.dll"
           }
         }
       },
@@ -758,15 +860,18 @@
         "runtime": {
           "lib/net10.0/QuestPDF.dll": {
             "assemblyVersion": "2026.9.2.0",
-            "fileVersion": "2026.9.2.0"
+            "fileVersion": "2026.9.2.0",
+            "localPath": "QuestPDF.dll"
           }
         },
         "native": {
           "runtimes/win-x64/native/questpdf_qpdf.dll": {
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "questpdf_qpdf.dll"
           },
           "runtimes/win-x64/native/questpdf_skia.dll": {
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "questpdf_skia.dll"
           }
         }
       },
@@ -777,14 +882,16 @@
         "runtime": {
           "lib/net6.0/SkiaSharp.dll": {
             "assemblyVersion": "2.88.0.0",
-            "fileVersion": "2.88.8.0"
+            "fileVersion": "2.88.8.0",
+            "localPath": "SkiaSharp.dll"
           }
         }
       },
       "SkiaSharp.NativeAssets.Win32/2.88.8": {
         "native": {
           "runtimes/win-x64/native/libSkiaSharp.dll": {
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "libSkiaSharp.dll"
           }
         }
       },
@@ -796,7 +903,8 @@
         "runtime": {
           "lib/netstandard2.0/SQLitePCLRaw.batteries_v2.dll": {
             "assemblyVersion": "2.1.11.2622",
-            "fileVersion": "2.1.11.2622"
+            "fileVersion": "2.1.11.2622",
+            "localPath": "SQLitePCLRaw.batteries_v2.dll"
           }
         }
       },
@@ -804,14 +912,16 @@
         "runtime": {
           "lib/netstandard2.0/SQLitePCLRaw.core.dll": {
             "assemblyVersion": "2.1.11.2622",
-            "fileVersion": "2.1.11.2622"
+            "fileVersion": "2.1.11.2622",
+            "localPath": "SQLitePCLRaw.core.dll"
           }
         }
       },
       "SQLitePCLRaw.lib.e_sqlite3/2.1.11": {
         "native": {
           "runtimes/win-x64/native/e_sqlite3.dll": {
-            "fileVersion": "0.0.0.0"
+            "fileVersion": "0.0.0.0",
+            "localPath": "e_sqlite3.dll"
           }
         }
       },
@@ -822,7 +932,8 @@
         "runtime": {
           "lib/net6.0-windows7.0/SQLitePCLRaw.provider.e_sqlite3.dll": {
             "assemblyVersion": "2.1.11.2622",
-            "fileVersion": "2.1.11.2622"
+            "fileVersion": "2.1.11.2622",
+            "localPath": "SQLitePCLRaw.provider.e_sqlite3.dll"
           }
         }
       },
@@ -830,7 +941,8 @@
         "runtime": {
           "lib/net9.0/System.Numerics.Tensors.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.24.52809"
+            "fileVersion": "9.0.24.52809",
+            "localPath": "System.Numerics.Tensors.dll"
           }
         }
       },
@@ -838,7 +950,8 @@
         "runtime": {
           "lib/net8.0/System.Resources.Extensions.dll": {
             "assemblyVersion": "8.0.0.0",
-            "fileVersion": "8.0.23.53103"
+            "fileVersion": "8.0.23.53103",
+            "localPath": "System.Resources.Extensions.dll"
           }
         }
       },
@@ -846,7 +959,8 @@
         "runtime": {
           "runtimes/win/lib/net10.0/System.Speech.dll": {
             "assemblyVersion": "10.0.0.1",
-            "fileVersion": "10.0.125.57005"
+            "fileVersion": "10.0.125.57005",
+            "localPath": "System.Speech.dll"
           }
         }
       },
@@ -902,7 +1016,7 @@
       "serviceable": false,
       "sha512": ""
     },
-    "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.57": {
+    "runtimepack.Microsoft.Windows.SDK.NET.Ref/10.0.19041.87": {
       "type": "runtimepack",
       "serviceable": false,
       "sha512": ""
